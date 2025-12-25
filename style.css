@@ -1,0 +1,167 @@
+body {
+  background-color: #e3e4e6;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.5;
+  padding: 20px 0;
+}
+
+.cv-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: white;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+.left-sidebar {
+  background-color: white;
+  padding: 30px 25px;
+  height: 100%;
+}
+
+.contact-box {
+  background-color: #e6e8ec;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 1px;
+}
+
+.section-header {
+  background-color: #e6e8ec;
+  padding: 8px 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #444;
+  font-size: 13px;
+  margin-bottom: 15px;
+  margin-top: 30px;
+}
+
+.contact-box .section-header {
+  background: none;
+  padding: 0;
+  border-bottom: none;
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.right-content {
+  background-color: white;
+  padding: 40px 35px;
+}
+
+.profile-img-container {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border: 5px solid #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.main-header {
+  display: flexbox;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.header-row {
+  border-bottom: 2px solid #ddd;
+}
+
+.left-sidebar {
+  background-color: white;
+  padding: 30px 25px;
+  height: 100%;
+}
+
+.main-header h1 {
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 32px;
+  color: #2c2c2c;
+  margin-bottom: 5px;
+}
+.main-header h2 {
+  font-size: 18px;
+  color: #666;
+  font-weight: normal;
+}
+
+.contact-group {
+  margin-bottom: 12px;
+}
+.contact-label {
+  font-weight: 700;
+  font-size: 12px;
+  display: block;
+  color: #555;
+  text-transform: capitalize;
+  margin-bottom: 2px;
+}
+.contact-value {
+  font-size: 13px;
+  color: #333;
+  word-wrap: break-word;
+  font-weight: 500;
+}
+
+.clean-list {
+  list-style: none;
+  padding: 0;
+}
+.clean-list li {
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  color: #555;
+}
+.clean-list li:last-child {
+  border-bottom: none;
+}
+
+.experience-item {
+  margin-bottom: 25px;
+}
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2px;
+}
+.exp-title {
+  font-weight: bold;
+  font-size: 15px;
+}
+.exp-year {
+  font-size: 14px;
+  color: #888;
+}
+.exp-company {
+  font-weight: 600;
+  font-size: 14px;
+  color: #444;
+  display: block;
+  margin-bottom: 8px;
+}
+.exp-desc {
+  padding-left: 18px;
+  margin-bottom: 0;
+  color: #555;
+}
+.exp-desc li {
+  margin-bottom: 4px;
+}
+
+.profile-text {
+  text-align: justify;
+  color: #555;
+}
